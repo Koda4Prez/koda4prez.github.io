@@ -13,35 +13,38 @@
 </head>
 
 <body>
-    <div class="LayoutDesktop__Wrapper">
-        <div class="LayoutDesktop-Section__Wrapper">
-            <div class="LayoutDesktop-Navi__Container" id="PrimaryBorder__Theme">
-                <nav class="Navi-Main__Container">
-                    <a href="index.html">INDEX-01</a>
-                    <a href="about.html">ABOUT-02</a>
-                    <a href="#">WORKS-03</a>
-                    <a href="404.html">PHOTO-04</a>
-                </nav>
+    <div class="layout--desktop__wrapper">
+        <img src="assets/imgs/borders/navi-line-top.svg" id="theme--navi-brdr">
+        <nav class="layout--desktop__navi-wrapper">
+            <div class="layout--desktop__navi-container">
+                <a href="index.html">INDEX</a>
+                <a href="about.html">ABOUT</a>
+                <a href="#">WORK</a>
+                <s><a href="404.html">PHOTO</a></s>
+            </div>
+        </nav>
+        <img src="assets/imgs/borders/navi-line-bot.svg" id="theme--navi-brdr">
+        <div class="layout--desktop__main-wrapper" style="height: 100%;">
+            <div class="layout--desktop__main-container">
+                <div id="theme--ttle-text">
+                    <h2>MY BEST WORKS</h2>
+                </div>
+                <hr id="theme--ttle-line">
+                <p>Throughout my academic career, I've worked on various projects.</p>
+                <p>My favorite, by far, was getting the opportunity to work with Amtrak to accommodate guests'
+                    navigation. Before this project, I had always made things to accommodate myself (personal projects),
+                    but this experience got me much more interested in the idea of designing for someone else's needs.</p>
+                <a href="amtrak.html" style="text-decoration: underline;">VIEW CASE STUDY</a>
             </div>
         </div>
-        <div class="LayoutDesktop-Section__Wrapper">
-            <div class="LayoutDesktop-Body__Container" id="SecondaryBorder__Theme">
-                <h2>My Work</h2>
-                <p>Throughout my academic career, I've worked on various projects big and small. My favorite, by far,
-                    was getting the opportunity to work with Amtrak to accommodate guests' navigation. My approach was
-                    to redesign many of the signs seen around the station, such as
-                    guidance pylons and overhead signage. Before this project, I had always made things to accommodate
-                    myself, but this experience got me much more interested in the idea of designing
-                    for someone else's needs.</p>
-                <p>Besides that, I've spent a lot of time working closely with my colleagues. Currently, I am in the
-                    process of internship searching.</p>
-            </div>
-            <div class="LayoutDesktop-Foot__Container" id="SecondaryBorder__Theme">
+        <footer class="layout--desktop__foot-wrapper">
+            <hr id="theme--foot-line">
+            <div class="layout--desktop__foot-container">
                 <span>©FRED AYALA</span>
-                <span><a href="404.html">CONTACT</a> / <a href="404.html">SITEMAP</a></span>
+                <span><a href="contact.html">CONTACT</a> / <a href="404.html">SITEMAP</a></span>
                 <span>LAST UPDATE: N/A</span>
             </div>
-        </div>
+        </footer>
     </div>
 </body>
 
