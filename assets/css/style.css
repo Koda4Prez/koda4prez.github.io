@@ -1,4 +1,4 @@
-@import url('../CSS/fonts.css');
+@import url('../css/fonts.css');
 
 * {
   margin: 0;
@@ -16,7 +16,7 @@
  */
 :root {
   /* Background Images */
-  --background-img-body: url(../imgs/textures/spiral-background.png);
+  --background-img-body: url('../imgs/textures/spiral-background.png');
   --background-img-main: url('../imgs/textures/maroon-background.jpg');
   --background-img-head: url('../imgs/textures/swirls-background.jpg');
 
@@ -61,7 +61,7 @@ body {
   font-family: var(--font-family-text);
   
   background-color: var(--color-inky);
-  background-image: var(--background-img-body);
+  background-image: url('../imgs/textures/spiral-background.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
